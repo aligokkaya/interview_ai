@@ -2,3 +2,4 @@ venv/
 *.html
 .env
 *.pdf
+*.png
