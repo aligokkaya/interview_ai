@@ -1,0 +1,24 @@
+Job Title: Senior Full Stack Engineer
+Company: Bay Area-based, YC-backed, technology-powered retailer (serving women).
+Tech Stack Highlights:
+- 6+ years of software development experience
+- 2+ years of React and Python experience
+- Python web frameworks, PyTest (testing framework)
+- AWS (cloud provider), Kubernetes, Postgres, SQL
+- CI/CD, Containerized workloads
+- Common API and backend testing patterns
+- Queue-based or event-driven systems (Nice to have)
+
+Core Values:
+- Customer-first mindset
+- Data-driven thinking
+- High standards & attention to detail
+- Comfort with challenges
+- Thoughtful problem-solving
+
+Mission: Create a seamless shopping experience for women. Fast-growing startup building data-driven retail experiences. High-velocity engineering team.
+Location: Fully remote (Nice to have) or Bay Area (California-based).
+Remote culture: Remote environment with colleagues across locations.
+Note: AI tools may be used in hiring, but human judgment handles final decisions.
+OKR framework, Sprint-based environment.
+Leading/Managing engineering team of 3+ (Nice to have).

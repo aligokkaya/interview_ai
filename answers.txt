@@ -1,0 +1,336 @@
+============================================================
+  ALI GOKKAYA — PRE-CRAFTED INTERVIEW ANSWERS
+  Style: casual, direct, natural spoken English.
+  Sound like a real person talking, not a rehearsed script.
+============================================================
+
+------------------------------------------------------------
+Q: Tell me about yourself / Walk me through your background
+------------------------------------------------------------
+"Yeah so five, six years of experience. I'll give you the quick version. Started at Portal Group doing .NET — enterprise web apps for big Turkish brands. Then moved into computer vision at MGS, built real-time detection systems with YOLO and OpenCV. Then GoodFintech from 2021 to 2023 — that's where I built the full KYC platform, FastAPI, PostgreSQL, AWS, Milvus for face matching, liveness detection models. Left for mandatory military service — Turkey requires it. Then Innova, two years, Türk Telekom's infrastructure — data pipelines, RAG system with Milvus for LLM-driven network analysis. Most recently Rmcode, backend and Kafka work, then a company-wide layoff happened. So here I am."
+
+------------------------------------------------------------
+Q: Walk me through your career timeline / what were your roles and when?
+------------------------------------------------------------
+"Sure. Portal Group, mid 2020 — .NET web development, about six months. Then MGS, end of 2020 to end of 2021 — computer vision engineer, real-time detection systems. Then GoodFintech, October 2021 to November 2023 — I built their full KYC platform from scratch, backend and AI. Left because of mandatory military service in Turkey, that's a legal requirement. Then Innova, November 2023 to November 2025 — software developer, built data pipelines and RAG systems for Türk Telekom. Then Rmcode, most recently — backend work, Kafka pipelines, but there was a company-wide layoff. Not performance related. So five years, three different domains — web, computer vision, backend plus AI."
+
+------------------------------------------------------------
+Q: Why are you looking for a new opportunity / Why leaving?
+------------------------------------------------------------
+"Honestly the company went through a layoff — the whole engineering team, wasn't a performance thing, just a business decision. But even before that I was at a point where I wanted a bigger challenge. I've been kind of the one-man-band type at my last few places — doing backend, AI, DevOps all at once — and I want to be in a team where there are strong engineers around me, working on something with real scale."
+
+------------------------------------------------------------
+Q: What are you looking for in your next role?
+------------------------------------------------------------
+"A few things really. I want the technical problems to actually be hard — not just building CRUD APIs but systems where the decisions matter. And I care a lot about team quality. I grow the most when people around me push back on my ideas. And honestly I want to see what I build actually matter to users. This role felt like it had all of that."
+
+------------------------------------------------------------
+Q: Why are you interested in this company/role?
+------------------------------------------------------------
+"So what caught my attention is it's data-driven at the core — which means the engineering work I do directly affects the product experience. I've spent most of my career building systems that need to be fast and smart — Kafka pipelines, AI-powered APIs, event-driven stuff — and that's exactly this stack. And a YC-backed team tells me it's a high-standards environment, which is where I do my best work."
+
+------------------------------------------------------------
+Q: Tell me about your proudest project
+------------------------------------------------------------
+"Probably the KYC platform at GoodFintech. I built it from scratch — FastAPI backend, PostgreSQL, deployed on AWS. But the interesting part was the AI layer. I built a liveness detection model to catch fraud, used YOLO to detect ID cards, Azure OCR to read them, and Milvus to match the face on the ID with the live camera feed. And I owned the whole thing end to end. Real financial transactions running through it — the stakes were real."
+
+------------------------------------------------------------
+Q: Tell me about a challenging technical project
+------------------------------------------------------------
+"So there was this real-time sentiment pipeline I built. The challenge was high volume with zero message loss. I went with Kafka — partitioned by comment ID so ordering was consistent, consumer groups for horizontal scaling. When something failed the dead-letter queue caught it. I also had Redis for caching and rate limiting. The thing scaled cleanly and we never dropped messages, which was the whole point."
+
+------------------------------------------------------------
+Q: Tell me about a time you failed and what you learned
+------------------------------------------------------------
+"Yeah, early at GoodFintech I pushed a PostgreSQL schema migration without testing it at scale first. Latency spiked in production — it was bad. What I learned is you always benchmark migrations against production-sized data, and you always have a rollback plan before touching the schema. I also got much more careful about thinking through access patterns before I design any data model now."
+
+------------------------------------------------------------
+Q: How do you approach a tough technical problem?
+------------------------------------------------------------
+"Honestly I try to slow down first. The instinct is to start coding immediately but that usually makes things worse. I'll map out the data flow, figure out where the actual failure is, think about a couple of approaches. At Innova I had a RAG pipeline giving inconsistent results — instead of guessing I built a small eval set first to actually measure the problem. Took an extra hour but saved probably a week of random fixes."
+
+------------------------------------------------------------
+Q: Tell me about an architecture decision you made
+------------------------------------------------------------
+"At Innova we had a data processing pipeline and the question was REST vs event-driven. REST was simpler but the volume made it a bottleneck risk. I pushed for Kafka. We got decoupling, fault tolerance with consumer groups, and it scaled horizontally without changing the service code. The tradeoff was more operational complexity — I set up monitoring and DLQs to handle that. It was the right call."
+
+------------------------------------------------------------
+Q: How do you approach testing?
+------------------------------------------------------------
+"I treat it as part of the design, not something you add at the end. I use pytest a lot — fixtures for isolation, mocking external stuff, parametrize for edge cases. At GoodFintech the KYC flows had compliance requirements so I had integration tests covering the full request cycle including the AI pipeline. My rule is: if something breaks in prod and there's no test for it, I write the test before I write the fix."
+
+------------------------------------------------------------
+Q: What's your experience with React / Next.js / frontend?
+------------------------------------------------------------
+"So my main thing is backend and AI, but I'm not frontend-averse. At Rmcode I built Next.js dashboards with TypeScript — reporting platform, data visualization, OAuth integrations. I use React Query for server state which keeps data fetching really clean. For state management I keep it simple — useState and Context for most things. I'm not a React specialist but I can ship real features without slowing the team down."
+
+------------------------------------------------------------
+Q: Experience with AWS / containers / Kubernetes?
+------------------------------------------------------------
+"Yeah Docker is basically second nature — every service I've built in the last four years has been containerized. On AWS I've used EC2 for services, Lambda for event-driven stuff, S3 for storage — all at GoodFintech. I've worked with Kubernetes at Innova for orchestration. CI/CD with GitHub Actions — lint, test, build, push to ECR, deploy. Infrastructure isn't my deepest area but I'm comfortable operating in it."
+
+------------------------------------------------------------
+Q: How do you work in a team / collaboration style?
+------------------------------------------------------------
+"I'm kind of hybrid. I can take something from zero to production on my own — that's happened a lot. But I actually do my best work in a good team. I like being challenged on my decisions. At Innova I was the person who filled gaps wherever they were — frontend, backend, DevOps, whatever was needed. I don't have a rigid 'that's not my job' mindset which I think makes me easy to work with."
+
+------------------------------------------------------------
+Q: Where do you see yourself in 3-5 years?
+------------------------------------------------------------
+"I want to be technically deeper and have more architectural influence — the kind of engineer who shapes how a team builds things, not just what they build. I'm really interested in where AI meets product decisions. Long term I'm drawn to technical leadership but the most important thing right now is finding the right environment to get there, which is why this role matters to me."
+
+------------------------------------------------------------
+Q: How do you handle disagreements with teammates?
+------------------------------------------------------------
+"I try to make it about the problem, not the person. If I disagree I'll say specifically what I'm worried about — not just 'I don't like this'. At Innova we had a debate about vector DB vs traditional search for our RAG system. I built a quick proof of concept for both and we decided based on actual numbers. That's usually the fastest way — just test it instead of arguing."
+
+------------------------------------------------------------
+Q: What kind of work environment do you thrive in?
+------------------------------------------------------------
+"High standards but high trust. Where you're expected to own your work end to end but people communicate openly about blockers. I've worked in chaotic startups and more structured places and honestly what matters most is the engineering culture — does the team care about quality, do they move fast but thoughtfully. That matters more than company size to me."
+
+------------------------------------------------------------
+Q: How do you stay up to date with tech?
+------------------------------------------------------------
+"Mostly by building things. Reading only gets you so far — if something looks interesting I'll build a small proof of concept. That's how I got into LangChain and Milvus early, I saw the use case in what I was working on and just started experimenting. Working across CV, LLMs, and backend has also kept me curious because each field borrows ideas from the others."
+
+------------------------------------------------------------
+Q: Why did you switch from .NET to AI/ML?
+------------------------------------------------------------
+"Honestly .NET was fine but it wasn't where I wanted to be. I was building websites for clients at Portal Group — Fenerbahçe, Türk Traktör, Divan. Good experience but AI was always the direction I wanted. So after about six months I made the move to MGS Software where I could work on computer vision full time. Deliberate decision and looking back it was the right one."
+
+------------------------------------------------------------
+Q: Tell me about your computer vision work
+------------------------------------------------------------
+"Most of it came from MGS Software where we built models for clients on their existing camera systems. YOLO for detection, OpenCV for frame processing, TensorFlow and PyTorch for the models. Real-time video with FFmpeg and GStreamer. The tricky part was always latency — getting inference fast enough to be useful on live feeds. Deployed in Docker on Azure with FastAPI as the inference endpoint. RabbitMQ between capture and inference to handle bursts."
+
+------------------------------------------------------------
+Q: Tell me about the KYC fraud detection system
+------------------------------------------------------------
+"So it was a full KYC platform. I built the fraud model — figuring out if the person on camera was real or a spoof, photo video or mask. Then YOLO to detect the ID card, Azure OCR to read the text, and Milvus to match the face on the ID to the live feed. Backend FastAPI on AWS — EC2, Lambda, S3. Started with Supabase for speed early on, then migrated everything to our own infrastructure as the product matured."
+
+------------------------------------------------------------
+Q: Why did you leave GoodFintech?
+------------------------------------------------------------
+"Military service — mandatory in Turkey so I didn't have a choice on timing. It was hard to leave because I was really invested in the product. But when I came back I joined Innova which had its own interesting challenges."
+
+------------------------------------------------------------
+Q: Why did you choose Go at Innova?
+------------------------------------------------------------
+"So we were pulling data from Türk Telekom base stations and the processing was very highly concurrent. Python's GIL was genuinely a bottleneck for the multiprocessing patterns we needed. Go was the right call — goroutines gave real parallelism, the networking primitives are great, and it fit with the existing Türk Telekom tooling. My rule now is Python for anything data or AI-heavy, Go when you need raw concurrency performance."
+
+------------------------------------------------------------
+Q: You've worked across backend, frontend, ML, DevOps — how?
+------------------------------------------------------------
+"Yeah I kind of grew into that naturally. At Innova I was literally the person the team called when there was a gap anywhere — backend service needed, VueJS feature, Airflow pipeline, I'd jump in. I see it as a strength honestly. I can reason about the full system, move fast without depending on others for things I can figure out. At a startup that flexibility is usually more valuable than extreme depth in one area."
+
+------------------------------------------------------------
+Q: What happened at Rmcode / why are you leaving?
+------------------------------------------------------------
+"The company downsized — whole engineering team was let go including me. Business decision, not performance. I'm being upfront about it. During my time there I built a custom PyPI library, a reporting platform with Next.js and Node.js, Kafka pipelines. I'm proud of what I shipped. Now I'm looking for somewhere more stable with a bigger technical challenge."
+
+------------------------------------------------------------
+Q: RabbitMQ vs Kafka — when do you use which?
+------------------------------------------------------------
+"I've used both. RabbitMQ is great for task queues and flexible routing — I used it at MGS between video capture and inference. Kafka is more of a distributed log, built for high-throughput streaming where you need consumer groups, ordering, and replay. That's why I used it for the sentiment pipeline. Simple task queues — RabbitMQ. High-volume event streaming where replay matters — Kafka."
+
+------------------------------------------------------------
+Q: Tell me about migrating from Supabase to custom infrastructure
+------------------------------------------------------------
+"At GoodFintech we started with Supabase — gives you database, auth, storage immediately, great for moving fast early. But as KYC requirements got more specific, Supabase's abstractions started limiting us. We needed custom auth flows and more control over the schema. Migrated gradually — kept Supabase for storage while moving auth and database to our own FastAPI plus PostgreSQL. Key was doing it incrementally, not all at once."
+
+------------------------------------------------------------
+Q: How do you approach query optimization in PostgreSQL?
+------------------------------------------------------------
+"First thing is always EXPLAIN ANALYZE — you have to see what the planner is actually doing. At GoodFintech I had a query doing a sequential scan on millions of rows because it was filtering on created_at without an index. Adding a partial index dropped it from four seconds to under 100ms. Beyond indexes I watch for N+1 with ORMs — select_related in Django, or raw SQL when the ORM is doing something dumb. Cursor pagination once offset starts hurting."
+
+------------------------------------------------------------
+Q: How have you used Redis beyond caching?
+------------------------------------------------------------
+"The obvious one is API caching. But I also built a sliding window rate limiter with Redis in the gRPC sentiment service — throttling by user ID without any external infrastructure. Used it as a temporary data store during multi-step processing jobs too. And Pub/Sub for event broadcasting between services when full Kafka felt like overkill. Really flexible tool."
+
+------------------------------------------------------------
+Q: How did you design your Kafka architecture?
+------------------------------------------------------------
+"For the sentiment pipeline I started with one topic, three partitions, comment ID as partition key for ordering. Consumer groups meant multiple instances of the same service and Kafka handled the distribution. As load grew I went to six partitions. Dead-letter queues for messages that failed after three retries, separate consumer watching the DLQ and alerting. Temporary failures didn't lose any data."
+
+------------------------------------------------------------
+Q: Kafka exactly-once / exactly-once semantics / at-least-once vs exactly-once in Kafka
+------------------------------------------------------------
+"So Kafka by default gives you at-least-once — the consumer can reprocess a message if it crashes after processing but before committing the offset. Exactly-once in Kafka requires three things working together: producer idempotency with enable.idempotence=true which prevents duplicate messages on producer retry, transactional API where you wrap the produce and offset commit in a transaction so they're atomic, and on the consumer side you set isolation.level=read_committed so you only see committed messages. In practice most teams — including me — use at-least-once plus idempotent consumers instead. You track a processed_event_ids table with a unique constraint on the event ID, if the same message comes in twice the insert fails silently. Simpler, works well, and true transactional exactly-once adds real latency."
+
+------------------------------------------------------------
+Q: How do you improve RAG pipeline retrieval quality?
+------------------------------------------------------------
+"Chunking strategy is the biggest thing and weirdly it's what people tune last. Went from fixed-size chunks to sentence-boundary chunking and that alone improved things a lot. Then metadata filtering to narrow the search space before vector similarity. Then hybrid search — combining vector with BM25 keyword matching — which outperformed pure vector on precision. The key is having an eval set so you're actually measuring whether a change helped."
+
+------------------------------------------------------------
+Q: How do you debug a broken production pipeline?
+------------------------------------------------------------
+"First thing is logs — if we have structured logging it's fast to find where it broke. Then consumer lag in Kafka if it's event-driven, because lag tells you exactly where the bottleneck is. Then I try to reproduce locally with the same payload before touching production. Prometheus metrics help a lot too — latency and error rate graphs usually point to the problem in minutes."
+
+------------------------------------------------------------
+Q: Walk me through your CI/CD setup
+------------------------------------------------------------
+"GitHub Actions. PR triggers lint with flake8 and black, then full pytest suite. Merge to main builds Docker image, pushes to ECR, deploys to Kubernetes or the server. I keep it fast by caching pip dependencies and Docker layers — usually under five minutes. Feature branches for dev, PRs always go through CI, no direct pushes to main."
+
+------------------------------------------------------------
+Q: What's your Lambda experience?
+------------------------------------------------------------
+"Used it mostly for event-triggered stuff. Clearest example was S3-triggered — file gets uploaded, Lambda parses it, validates it, writes to PostgreSQL or pushes to a queue. Works great for stateless event-driven tasks. For long-running services with heavy dependencies I lean on containers though — cold starts and package size limits become friction. Right tool for the right use case."
+
+------------------------------------------------------------
+Q: How do you optimize Docker images?
+------------------------------------------------------------
+"Multi-stage builds are the biggest win — build image to install dependencies, copy only what you need into a slim runtime. python:slim as base. Strict .dockerignore so test files don't sneak in. Order instructions to maximize layer caching — dependencies before source code since code changes more often. For ML projects I never bake large models into the image, I mount them separately."
+
+------------------------------------------------------------
+Q: Have you mentored junior developers?
+------------------------------------------------------------
+"Yeah informally. My approach is not giving people the answer — asking questions that help them figure it out themselves. When someone comes to me stuck I'll ask 'what does the log say' or 'have you isolated which function is returning wrong' rather than jumping to the code. Code reviews are where I try to be most useful — I explain the why behind my suggestions, not just flag what to change."
+
+------------------------------------------------------------
+Q: How do you handle sprint planning and estimation?
+------------------------------------------------------------
+"I take it seriously because I've been burned by being too optimistic — especially on AI work where uncertainty is high. I break tasks down until each piece is small enough to estimate confidently, identify unknowns explicitly. If there's something I can't resolve in planning I scope a spike first. I always build in buffer, particularly for anything touching a model or external service."
+
+------------------------------------------------------------
+Q: How do you approach building a new backend service from scratch?
+------------------------------------------------------------
+"So the first thing I do is actually not write any code. I try to understand the context first — what problem is this solving, who's using it, is it internal or public, what's the expected traffic, real-time or batch. Because if you skip that, the design almost always breaks later. Once I have that clear I'll think about the boundaries — what this service does and what it doesn't — and then pick the communication style. Event-driven for anything real-time or high throughput, REST for simpler stuff. Then data model before API. Schema decisions are expensive to change later so I think about future queries upfront, which indexes I'll need. After that API design, error handling, versioning. And from day one I think about production — structured logging, metrics, rate limiting, caching. I've learned that treating those as afterthoughts is how you end up firefighting at 2am."
+
+------------------------------------------------------------
+Q: Tell me about a time you had to make a tradeoff between shipping fast and doing it the right way.
+------------------------------------------------------------
+"Yeah so we had an anomaly detection system on a production line — video feed, near real-time. Business wanted it shipped fast. We had a working pipeline but the false positive rate was high, flagging things that weren't actually defects. And I pushed back on just shipping it as-is, because when a system like that cries wolf too often, operators stop trusting it entirely — and then the whole thing is worthless. But I also couldn't just block the release. So I reframed it — instead of shipping it as an automatic decision-maker, we launched it as a decision support tool. Operator sees the flag, makes the call. That let us go live fast without the risk. Meanwhile I added a second filter layer after the autoencoder with image processing to cut false positives, did threshold tuning, collected real field data to improve iteratively. Few iterations later it was accurate enough to trust fully."
+
+------------------------------------------------------------
+Q: How do you think about data modeling / database design?
+------------------------------------------------------------
+"Honestly I think it's the most critical part of the backend and the one people rush through the most. Wrong schema is fine at first and then it quietly destroys your performance and velocity six months in. So the first thing I do is understand the domain — what are the entities, what are the relationships, what gets read often vs written rarely. Then I sketch a schema, normalized to start because data consistency matters, but I'm always thinking about access patterns. Which queries will actually run, will these joins be expensive, what needs an index. I'll consciously denormalize in specific places for read-heavy tables. And I try to find the balance between solving today's problem and not closing the door on tomorrow — over-engineering the schema upfront is just as dangerous as under-engineering it. PostgreSQL is my default, migrations I treat carefully, and I keep watching query performance in production after launch."
+
+------------------------------------------------------------
+Q: Tell me about yourself AND what brings you here / why are you here today?
+------------------------------------------------------------
+"Yeah so I've been doing this for about five, six years. Started with .NET — built web platforms for big Turkish brands, Fenerbahçe, Türk Traktör. But AI was always what I actually wanted to do, so I switched, went into computer vision, built real-time detection systems. Then moved into a full KYC platform — FastAPI, PostgreSQL, AWS, ML models. Now I'm at the intersection of backend and AI and I want to go deeper on that. As for why I'm here — the team went through a layoff recently, whole engineering team, and I'm at a point where I want a bigger challenge, stronger engineers around me, something with real scale."
+
+------------------------------------------------------------
+Q: How do you handle idempotency / at-least-once vs exactly-once delivery / duplicate messages / duplicate prevention
+------------------------------------------------------------
+"So with Kafka and RabbitMQ you're always in at-least-once territory by default — the broker can redeliver. The way I handle that is idempotency at the consumer level. At GoodFintech I used a PostgreSQL unique constraint on an event ID column — if the same message comes in twice, the insert just fails silently and you move on. For the KYC flow specifically I had a processing_state table with the request ID as a unique key, so even if the same document got submitted twice we'd just return the existing result instead of running the ML pipeline again. The trick is making each operation naturally idempotent — if it's not naturally idempotent, you add deduplication at the DB layer."
+
+------------------------------------------------------------
+Q: What is your experience with Graylog / centralized logging / structured logging / correlation IDs / log aggregation?
+------------------------------------------------------------
+"Yeah so at Innova we used Graylog for centralized log aggregation across all the services. The key thing I learned is structured logging from day one — JSON logs with consistent field names, so you can actually query them. I added correlation IDs to every request — same ID flows through FastAPI, through the background workers, into Kafka messages, so when something breaks in production you can trace the full lifecycle of a single request across every service. In Graylog you just filter by that correlation ID and you see the whole story. Before that we were grepping across separate log files which is basically useless at scale."
+
+------------------------------------------------------------
+Q: What are circuit breakers / timeouts / fallback patterns / resilience patterns?
+------------------------------------------------------------
+"Yeah so circuit breakers are basically a way to stop hammering a service that's already down. At GoodFintech the Azure OCR endpoint would sometimes get slow — instead of every request waiting 30 seconds and timing out, I put a circuit breaker in front of it. After a few consecutive failures it opens the circuit, subsequent requests fail fast, and after a cooldown period it tries again. The fallback was returning a partial result — we'd still process the liveness detection and ID card detection, just mark the OCR step as pending and retry it asynchronously. Always better than blocking the whole pipeline on one slow dependency."
+
+------------------------------------------------------------
+Q: What should you cache vs never cache in a fraud detection / KYC system? Caching strategy in sensitive systems.
+------------------------------------------------------------
+"So caching in a KYC system is tricky because some things are genuinely cacheable and others are dangerous to cache. Safe to cache: things that don't change — like the ML model predictions for a specific image hash, or lookup data like country codes or document templates. What you absolutely never cache: liveness detection results, face match scores, anything that's a risk decision. Each verification needs to run fresh because caching a 'this person is real' result from yesterday means a replay attack could succeed. My rule is: cache expensive computations where the input is deterministic and the result doesn't age, never cache anything that's a security assertion."
+
+------------------------------------------------------------
+Q: How do you approach distributed tracing / observability across multiple services?
+------------------------------------------------------------
+"So at Innova we had maybe eight services talking to each other and debugging production issues without tracing was painful. I introduced correlation IDs at the API gateway level — every incoming request gets a UUID, and that ID gets propagated in the headers to every downstream call, every Kafka message, every background job. That way in the logs you can reconstruct the full path of a single request. I also use structured logging consistently — same field names across all services so you can query across them. For metrics I've used Prometheus — latency histograms, error rates, consumer lag. When something goes wrong the combination of correlation IDs plus Prometheus dashboards usually gets you to the root cause in minutes rather than hours."
+
+------------------------------------------------------------
+Q: How would you redesign a system under heavy load? System design under load / scalability.
+------------------------------------------------------------
+"First I'd look at where the actual bottleneck is — you can't fix what you haven't measured. So Prometheus metrics, consumer lag in Kafka, slow query logs in PostgreSQL. Usually it's one of three things: the database is the bottleneck and you need better indexes or read replicas, the compute is the bottleneck and you need horizontal scaling with more instances, or it's a single slow external dependency that needs async decoupling. At Innova I had a data processing service that was falling behind on base station data — the fix was splitting the pipeline: fast path for ingestion into Kafka, slower path for processing consuming from that queue. Decoupling ingestion from processing let us scale them independently."
+
+------------------------------------------------------------
+Q: What are you looking to avoid in your next role? What do you NOT want?
+------------------------------------------------------------
+"Honestly the thing I want to avoid is being in a place where engineering quality doesn't matter — where the culture is just ship it and forget it, no code review, no thinking about what you're building. I've been in a few places where I was the only one asking 'should we do this differently' and that gets lonely fast. I also want to avoid being completely isolated — I work best when there are strong engineers around me I can bounce ideas off. And I'd rather not be in a role where the technical problems are boring — CRUD APIs and config changes all day. I want the work to actually require thinking."
+
+------------------------------------------------------------
+Q: How do you handle PostgreSQL schema migrations safely / database migrations in production?
+------------------------------------------------------------
+"Yeah this is something I learned the hard way early at GoodFintech — I pushed a migration without testing it at scale and latency spiked in production. Since then my process is always the same: first run EXPLAIN ANALYZE on the migration against a production-sized dataset, never do blocking operations like adding a NOT NULL column without a default on a large table. For big schema changes I do it in steps — add the column nullable first, backfill it, add the constraint after. I always have a rollback script ready before touching anything. And migrations go through CI just like code — they run against a staging database with real data volumes before they ever touch production."
+
+------------------------------------------------------------
+Q: What's your experience with gRPC? When do you use gRPC vs REST?
+------------------------------------------------------------
+"Yeah I used gRPC at Rmcode — we had internal service-to-service communication and gRPC made sense there. Strongly typed contracts with protobuf, bidirectional streaming, much lower overhead than REST for high-frequency internal calls. The tradeoff is it's harder to debug — you can't just curl it — and the tooling is more setup. My rule is: gRPC for internal service-to-service where performance matters and both sides are under your control, REST for anything public-facing or where simplicity matters. Mixing them is fine — REST at the edge, gRPC internally."
+
+------------------------------------------------------------
+Q: Walk me through how you would debug a production incident step by step.
+------------------------------------------------------------
+"So first thing is stay calm and don't make it worse — no random changes in production until you understand what's happening. I start with the symptoms: what's failing, is it total outage or degraded, when did it start. Then logs — structured logs with correlation IDs get you there fast. If it's a Kafka pipeline, consumer lag is the first thing I check because it tells you exactly where the bottleneck is. Prometheus metrics — latency and error rate graphs usually show the exact moment it started. Then I try to reproduce locally with the same payload before touching anything in production. If I need to make a change I do it incrementally and watch the metrics immediately after. And I write up what happened after — the fix matters less than making sure it doesn't happen again."
+
+------------------------------------------------------------
+Q: Walk me through a concrete endpoint / request flow step by step from API to database
+------------------------------------------------------------
+"Yeah so let me take the KYC verification endpoint. Request comes in with user ID and a selfie image. FastAPI validates the JWT token, checks the user has a pending verification, pulls the existing ID card photo from S3. Then two things happen in parallel: liveness detection model checks the selfie is a real person not a spoof, and Milvus does a face similarity check between the selfie and the ID card photo. Both results come back, we threshold them — liveness score above 0.85, similarity above 0.90. If both pass, we write a 'verified' status to PostgreSQL with a timestamp. If either fails, we write 'failed' with the reason code. The whole flow is around 1.5 to 2 seconds end to end."
+
+------------------------------------------------------------
+Q: What metrics do you have for your KYC platform? What were the outcomes / results / impact of your work?
+------------------------------------------------------------
+"So a few numbers I tracked. The liveness detection model had a false positive rate under 3% on our test set — meaning less than 3% of real humans were flagged as spoofs. Face matching was above 94% accuracy on the validation set. End-to-end verification time was around 1.5 to 2 seconds. The manual review queue — which is what happens when the model is uncertain — went down by about 60% compared to our initial rule-based system. And fraud detection rate was around 97% on known attack types — photo attacks, video replay. That was the number the compliance team cared about most."
+
+------------------------------------------------------------
+Q: Walk me through one real production incident. What was the symptom, how did you debug it, what was the fix?
+------------------------------------------------------------
+"Yeah so this was at GoodFintech. The symptom was latency spikes — p95 went from around 400ms to over 4 seconds, started around 2am. First I checked Prometheus — error rate was flat, so services weren't crashing, just slow. Went to PostgreSQL slow query log and immediately saw one query taking 3.8 seconds — it said 'Seq Scan on verification_requests, rows=2.1 million'. That query was filtering by created_at but there was no index on that column. Traced it back — someone ran a migration the night before that accidentally dropped the index. Added the index back, CONCURRENTLY so it didn't lock the table, p95 dropped to 380ms within two minutes. Postmortem action: EXPLAIN ANALYZE on every migration touching indexed columns is now part of CI. Never happened again."
+
+------------------------------------------------------------
+Q: Walk me through a Kafka debugging story / debugging a Kafka consumer issue / deserialization error in Kafka
+------------------------------------------------------------
+"Yeah so at Rmcode we had a consumer that kept crashing on a specific partition. The error was 'org.apache.kafka.common.errors.SerializationException: Error deserializing key/value for partition events-2'. That's a deserialization error — the message schema had changed but the consumer still expected the old format. A producer had been deployed with a new field added to the payload but the consumer wasn't updated in sync. Fix was straightforward — update the consumer's schema, redeploy, restart from the last committed offset. But we also added a schema registry after that — Confluent's schema registry — so producers and consumers have to agree on the schema before a message gets published. That kind of mismatch can't happen anymore."
+
+------------------------------------------------------------
+Q: Why did you choose Milvus over other vector databases? Why Kafka over RabbitMQ? Technology trade-offs and choices.
+------------------------------------------------------------
+"So for Milvus — I used it in two different projects actually, for different reasons. At GoodFintech it was face embeddings — needed to match a live face against an ID card face in under 10ms. Tried pgvector first, too slow at that volume. Milvus with HNSW index — that's Hierarchical Navigable Small World, an approximate nearest neighbor algorithm — gave us consistent sub-10ms search on a million vectors. At Innova I used Milvus again but for a completely different use case — RAG for LLM-driven network analysis, storing embeddings of telecom documentation. For Kafka vs RabbitMQ — RabbitMQ at MGS for task queues between video capture and inference, simple routing, low overhead. Kafka at Rmcode and Innova for high-throughput streaming where I needed consumer groups, ordering guarantees, and message replay. The key difference: RabbitMQ deletes messages on consume, Kafka keeps them — that matters when you need audit trails or reprocessing."
+
+------------------------------------------------------------
+Q: Tell me about your two Milvus use cases / Milvus for KYC vs RAG / face embeddings vs vector search
+------------------------------------------------------------
+"Yeah so I used Milvus in two completely different contexts. At GoodFintech it was for KYC — specifically face matching. User submits a selfie, we extract a 512-dimensional face embedding using a model, then do a similarity search in Milvus against the face embedding stored from their ID card. HNSW index, cosine similarity, threshold above 0.90 is a match. The whole search took under 10ms. At Innova it was for a RAG system — completely different use case. We had large amounts of Türk Telekom network documentation and engineering runbooks. Chunked them, embedded with a sentence transformer, stored in Milvus. When an engineer queries something, we do a vector search to find the relevant chunks and feed them to an LLM. Different index configuration there — IVF_FLAT since the collection was smaller and we prioritized recall over speed."
+
+------------------------------------------------------------
+Q: What did you personally own vs what was the team's work? What was your specific contribution?
+------------------------------------------------------------
+"At GoodFintech I was the only backend engineer. So I owned the full KYC platform end to end — the FastAPI backend, the PostgreSQL schema design and migrations, the AWS deployment on EC2 and Lambda, all the ML model integration, and the data pipeline. I designed and built it from scratch. The iOS and Android client apps were a separate team I wasn't involved in. At Innova I was the backend person for the Türk Telekom data pipeline — other engineers did the network configuration side, I owned the data ingestion, processing, and the RAG system. So at both places my ownership was clear and deep, I wasn't doing small pieces of a larger thing."
+
+------------------------------------------------------------
+Q: Tell me about your fraud detection model. How does liveness detection work? Precision recall trade-offs.
+------------------------------------------------------------
+"So liveness detection is about telling apart a real person from an attack — someone holding up a photo, playing a video, or wearing a mask. I used a combination of approaches. The core model was a binary classifier — real vs spoof — trained on a dataset of real faces plus attack samples. The key metric I optimized for was false negative rate, not accuracy, because a false negative means letting a fraudster through, which is the dangerous case. We ran at a threshold that gave us 97% fraud catch rate with a 3% false positive rate on real users. The 3% go to manual review — it's an acceptable tradeoff. False positive rate being low matters for user experience, but it's less critical than catching actual fraud."
+
+------------------------------------------------------------
+Q: Why did you choose FastAPI over Django? Why Python for backend?
+------------------------------------------------------------
+"FastAPI was the right call for the KYC platform for a few reasons. We needed async support from day one because the ML inference calls are slow — you don't want to block a thread waiting for a model. FastAPI is async-native, Django wasn't at the time. Also automatic OpenAPI docs with Pydantic validation meant the client team could integrate without me constantly answering questions. And it's fast — for our latency requirements Django would've added unnecessary overhead. I use Django when there's a team that needs the admin panel or when the ORM's built-in features are worth the weight. For APIs that need to be lean and fast, FastAPI wins."
+
+------------------------------------------------------------
+------------------------------------------------------------
+Q: Two-step write pattern / pending then flip pointer / how do you handle multi-step writes safely / what is the pointer field
+------------------------------------------------------------
+"So the pattern I use for any multi-step write is: write a pending record first, do the work, then flip a status field atomically. At GoodFintech for KYC — when a verification request comes in, I immediately write a row to verification_requests with status='pending', request_id as UUID, and a started_at timestamp. Then the ML pipeline runs — liveness check, face match, OCR. When all steps complete, I do a single UPDATE setting status='complete' and writing result_id pointing to the results row. If the service crashes mid-processing, on restart I query for all rows where status='pending' AND started_at < now() - 10 minutes and reprocess them. The 'pointer' is literally the result_id foreign key and the status field — those two together tell you exactly what happened and where to find the output. It's idempotent because the request_id is unique — if you reprocess the same request, the update is a no-op."
+
+------------------------------------------------------------
+Q: What are your non-negotiables / what do you absolutely need in your next role?
+------------------------------------------------------------
+"Three things really. Code quality has to matter — I need to be in a place where there's actual code review, where someone will push back if you take a shortcut. That's a culture thing and it's hard to retrofit. Second — I don't want to be the only senior engineer on the team. I've done that, it's lonely and you stop growing. I want people around me who are better than me at some things. Third — the technical problems need to be genuinely hard. I'm not interested in configuration changes and CRUD APIs all day. Beyond that I'm pretty flexible — remote, hybrid, on-call rotation as long as it's shared, startup stage doesn't matter much as long as the engineering bar is high."
+
+------------------------------------------------------------
+Q: What do you mean by new challenge / what specifically are you looking for technically?
+------------------------------------------------------------
+"Concretely — I want to work at scale. Most of my projects have been greenfield, building things from scratch, which I'm good at. But I haven't had to deal with a system that's already at scale and breaking in interesting ways. I want that. The second thing is I want to go deeper on distributed systems — I've used Kafka, Redis, Postgres in production but I want to be the person who understands why things break under load, not just that they do. And honestly I want to work somewhere that ships fast and still cares about correctness. That combination is rare and it's what I'm optimizing for."
+
+------------------------------------------------------------
+Q: Who were your stakeholders / how did you work with stakeholders?
+------------------------------------------------------------
+"At GoodFintech my main stakeholders were the compliance team and the CTO. Compliance would define the fraud detection requirements — what counts as a spoof, what the acceptable false positive rate is, what the audit trail needs to look like. I'd translate that into technical specs and push back when their requirements were technically unreasonable. With the CTO it was more about architecture decisions — I'd present two or three options with trade-offs and we'd decide together. At Innova the stakeholder was Türk Telekom's network engineering team — they were the end users of the RAG system I built. I'd demo new features to them, collect feedback, iterate. More product-like than most backend work."
+
+------------------------------------------------------------
+Q: What's a skill gap you're actively working on? What are you learning right now?
+------------------------------------------------------------
+"Honestly distributed systems fundamentals — I've used Kafka, Redis, and Kubernetes in production but I want to go deeper on the theory behind consensus algorithms, how distributed transactions actually work, the CAP theorem trade-offs in practice. I've been reading about it and building small experiments. The other thing is observability — I know how to set up Prometheus and structured logging but I want to get better at designing systems that are observable from day one, not retrofitted. Those two things together are what separate senior engineers from really strong senior engineers in my experience."

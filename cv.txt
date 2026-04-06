@@ -1,0 +1,76 @@
+Ali Gökkaya
+Senior Software Developer
+Location: Istanbul, Turkey
+
+Professional Summary:
+Software Developer with 5+ years of experience across backend engineering, AI/ML systems, and computer vision.
+Career spans from enterprise .NET web development through deep computer vision work, full-stack KYC/KYX platforms,
+telecom infrastructure systems, and LLM/RAG integrations. Consistently takes end-to-end ownership — design,
+development, deployment, and maintenance. Versatile across the stack, strongest in Python backend and AI engineering.
+
+Education:
+BSc. Computer Engineering — Iskenderun Technical University (2015–2019)
+
+Work Experience:
+
+1. Software Developer @ Rmcode Software (Nov 2025 – Present)
+   Reason for leaving: Company-wide layoff / team downsizing (not performance related)
+   - Built internal PyPI libraries to streamline developer workflows
+   - Developed a reporting platform: Next.js frontend, Node.js backend, FastAPI Python backend
+   - Built Kafka-based data pipelines and distributed queue architectures
+   - Integrated Gemini AI models to transform developer activity data into project insights
+   - Deployed services with Docker on AWS
+   Tech: Python, FastAPI, Next.js, Node.js, TypeScript, Kafka, Docker, AWS
+
+2. Software Developer @ Innova Bilişim / Türk Telekom (Nov 2023 – Nov 2025)
+   - Pulled and processed data from base stations across Türk Telekom infrastructure
+   - Chose Go (Golang) for multiprocessing-heavy services due to GIL limitations in Python and Türk Telekom tooling compatibility
+   - Built Python backend services with FastAPI and Django
+   - Developed automation systems using network protocols (SFTP, SSH)
+   - Built VueJS frontends for internal dashboards and tooling
+   - Orchestrated data pipelines with Apache Airflow
+   - Built RAG systems using Milvus Vector Database for LLM-driven network analysis
+   - Acted as "joker" engineer — filled gaps across backend, frontend, DevOps, and data
+   Tech: Python, FastAPI, Django, Go, VueJS, Airflow, Kafka, Redis, Docker, Milvus, PostgreSQL
+
+3. Software Developer @ GoodFintech Limited (Oct 2021 – Nov 2023)
+   Reason for leaving: Mandatory military service (Turkey)
+   - Built end-to-end KYC/KYX platform using DDD and Clean Architecture
+   - Fraud detection: built liveness detection model (real human vs. spoof — photo/video/mask)
+   - ID card detection: used YOLO to detect and extract identity cards from images
+   - OCR: integrated Azure ML OCR to extract text from detected ID cards
+   - Face matching: used Milvus vector database to match face on ID card with live camera feed
+   - JWT-secured async REST APIs with FastAPI and PostgreSQL
+   - Started on Supabase for speed, then migrated entire data layer to custom FastAPI + PostgreSQL
+   - Deployed on AWS: EC2 (long-running services), Lambda (event-driven), S3 (document storage)
+   - Model client-side deployment and ONNX/quantization model conversions
+   - Node.js services on the client side
+   Tech: Python, FastAPI, PostgreSQL, AWS (EC2/Lambda/S3), Docker, TensorFlow, PyTorch, OpenCV,
+         YOLO, Azure ML, Milvus, LangChain, Node.js, Supabase → custom infra
+
+4. ML & Computer Vision Engineer @ MGS Software (Dec 2020 – Nov 2021)
+   - Built customer-specific computer vision models on existing camera infrastructure
+   - Real-time video processing pipelines with FFmpeg and GStreamer
+   - Object detection with YOLOv4/v5, image processing with OpenCV
+   - Modeled with TensorFlow, Keras, and PyTorch
+   - Used RabbitMQ for async pipeline between video capture and model inference
+   - Exposed models via FastAPI REST endpoints
+   - Deployed on Azure with Docker
+   Tech: Python, FastAPI, OpenCV, YOLO, TensorFlow, Keras, PyTorch, Redis, RabbitMQ,
+         Docker, Azure, PostgreSQL
+
+5. Software Developer @ Portal Group (Jul 2020 – Dec 2020)
+   Reason for leaving: Wanted to transition into AI/ML — Portal Group was purely web development
+   - Built enterprise web applications for major Turkish brands:
+     Koçzer, New Holland, Türk Traktör, Divan Pastaneleri, Fenerbahçe, Feneriumun
+   - .NET MVC and .NET Core web development
+   Tech: .NET MVC, .NET Core, SQL Server
+
+Core Skills Summary:
+- Languages: Python (expert), Go, TypeScript, Node.js, C# (.NET)
+- Backend: FastAPI, Django, Express/NestJS, microservices, DDD, Clean Architecture
+- AI/ML: TensorFlow, PyTorch, Keras, YOLO, OpenCV, LangChain, LangGraph, ONNX
+- Frontend: Next.js, VueJS, React Query, TypeScript
+- Data: PostgreSQL, Redis, Kafka, RabbitMQ, Milvus, Airflow
+- Cloud: AWS (EC2, Lambda, S3), Azure, Docker, Kubernetes, CI/CD
+- Other: gRPC, SFTP/SSH automation, model optimization/quantization

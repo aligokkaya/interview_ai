@@ -1,0 +1,4 @@
+PyQt6
+SpeechRecognition
+deep-translator
+pyaudio
